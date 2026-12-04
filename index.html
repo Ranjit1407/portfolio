@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ranjit Kumar K J — Software & AI Engineer</title>
+  <meta name="description" content="Ranjit Kumar K J — B.Tech CSE (AI & Robotics), VIT Chennai '26. Builds RAG pipelines, multi-agent LLM systems, ML models and full-stack apps with Python, FastAPI, Django and React on PostgreSQL and AWS." />
+  <meta property="og:title" content="Ranjit Kumar K J — Software & AI Engineer" />
+  <meta property="og:description" content="RAG pipelines, multi-agent LLM systems, ML models and full-stack apps. Python · FastAPI · Django · React · PostgreSQL · AWS." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0c0f" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0c0f'/%3E%3Ctext x='10' y='43' font-family='monospace' font-size='30' font-weight='700' fill='%233ddc84'%3E%3E_%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script>
+    // Resolve theme before first paint to avoid a flash.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ───────────── status bar / nav ───────────── -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand__prompt">~/</span>ranjit<span class="caret" aria-hidden="true"></span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about" data-nav="about"><span>01</span>about</a>
+        <a href="#experience" data-nav="experience"><span>02</span>experience</a>
+        <a href="#projects" data-nav="projects"><span>03</span>projects</a>
+        <a href="#skills" data-nav="skills"><span>04</span>skills</a>
+        <a href="#contact" data-nav="contact"><span>05</span>contact</a>
+      </nav>
+      <div class="topbar__actions">
+        <button class="kbd-btn" id="paletteBtn" aria-label="Open command palette">
+          <kbd class="hide-sm">⌘K</kbd><span class="show-sm">menu</span>
+        </button>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────────── hero ───────────── -->
+    <section class="hero container" id="top">
+      <div class="hero__left">
+        <p class="eyebrow"><span class="dot dot--live" aria-hidden="true"></span>open to SWE · AI/ML · data roles</p>
+        <h1 class="hero__name">Ranjit Kumar K J</h1>
+        <p class="hero__role mono">
+          <span class="muted">&gt;</span> builds <span class="typed" id="typed">RAG pipelines</span><span class="cursor" aria-hidden="true">▍</span>
+        </p>
+        <p class="hero__lede">
+          Computer Science undergrad (B.Tech, AI &amp; Robotics, VIT Chennai '26) who builds full-stack
+          and AI systems in Python, FastAPI, Django and React. Most recently at Primesoft: a
+          compliance-first scraping platform that turns any web page into structured, grounded data.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projects"><span class="mono">./view</span> projects</a>
+          <a class="btn" href="Ranjit_Kumar_KJ_Resume.pdf" target="_blank" rel="noopener"><span class="mono">cat</span> resume.pdf</a>
+          <a class="btn btn--ghost" href="https://github.com/Ranjit1407" target="_blank" rel="noopener"><span class="mono">gh</span> Ranjit1407 ↗</a>
+        </div>
+        <dl class="meta mono">
+          <div><dt>loc</dt><dd>Chennai, IN · <span id="clock">--:--</span> IST</dd></div>
+          <div><dt>edu</dt><dd>B.Tech CSE (AI &amp; Robotics) · 2026</dd></div>
+          <div><dt>now</dt><dd>Software Developer Intern @ Primesoft</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__right">
+        <div class="term" id="terminal">
+          <div class="term__bar">
+            <span class="term__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term__title">guest@ranjit: ~</span>
+            <span class="term__hint mono">press <kbd>/</kbd></span>
+          </div>
+          <div class="term__body" id="termBody" role="log" aria-live="polite" aria-label="Interactive terminal">
+            <div id="termOut"></div>
+            <form class="term__line" id="termForm" autocomplete="off">
+              <label for="termInput" class="term__prompt"><span class="c-accent">guest@ranjit</span>:<span class="c-blue">~</span>$</label>
+              <input id="termInput" class="term__input" spellcheck="false" autocapitalize="off" aria-label="Terminal input — type help" />
+            </form>
+          </div>
+        </div>
+        <p class="term__caption mono muted">try: <button class="chip-cmd" data-cmd="help">help</button> <button class="chip-cmd" data-cmd="projects">projects</button> <button class="chip-cmd" data-cmd="skills">skills</button> <button class="chip-cmd" data-cmd="pipeline">pipeline</button> <button class="chip-cmd" data-cmd="sudo hire ranjit">sudo hire ranjit</button></p>
+      </div>
+    </section>
+
+    <!-- ───────────── metrics strip ───────────── -->
+    <section class="container" aria-label="Key numbers">
+      <div class="metrics">
+        <div class="metric"><span class="metric__v" data-count="0.77" data-dec="2">0.77</span><span class="metric__k">ROC-AUC · churn model</span></div>
+        <div class="metric"><span class="metric__v" data-count="73.5" data-dec="1" data-suffix="%">73.5%</span><span class="metric__k">recall on churn class</span></div>
+        <div class="metric"><span class="metric__v" data-count="60" data-suffix="+">60+</span><span class="metric__k">pytest tests · scraping platform</span></div>
+        <div class="metric"><span class="metric__v" data-count="10">10</span><span class="metric__k">LLM agents · SpecForge pipeline</span></div>
+        <div class="metric"><span class="metric__v" data-count="8.38" data-dec="2">8.38</span><span class="metric__k">CGPA / 10</span></div>
+        <div class="metric"><span class="metric__v" data-count="97" data-suffix="th">97th</span><span class="metric__k">percentile · JEE Main</span></div>
+      </div>
+    </section>
+
+    <!-- ───────────── 01 about ───────────── -->
+    <section class="section container" id="about">
+      <header class="section__head">
+        <span class="section__idx">01</span>
+        <h2>about</h2>
+        <span class="section__path mono">~/about.py</span>
+      </header>
+
+      <div class="about">
+        <div class="editor" aria-label="about.py">
+          <div class="editor__tabs mono"><span class="editor__tab is-active">about.py</span></div>
+<pre class="editor__code mono" tabindex="0"><code><span class="ln"></span><span class="c"># about.py — the short version</span>
+<span class="ln"></span><span class="k">from</span> vit <span class="k">import</span> BTech
+<span class="ln"></span>
+<span class="ln"></span><span class="k">class</span> <span class="f">RanjitKumarKJ</span>(Engineer):
+<span class="ln"></span>    location    = <span class="s">"Chennai, India"</span>
+<span class="ln"></span>    education   = <span class="f">BTech</span>(
+<span class="ln"></span>        major   = <span class="s">"Computer Science (AI &amp; Robotics)"</span>,
+<span class="ln"></span>        school  = <span class="s">"VIT Chennai"</span>,
+<span class="ln"></span>        years   = (<span class="n">2022</span>, <span class="n">2026</span>),
+<span class="ln"></span>        cgpa    = <span class="n">8.38</span>,
+<span class="ln"></span>    )
+<span class="ln"></span>    looking_for = [<span class="s">"software engineering"</span>, <span class="s">"AI/ML"</span>, <span class="s">"data"</span>]
+<span class="ln"></span>
+<span class="ln"></span>    <span class="k">def</span> <span class="f">stack</span>(self) -&gt; <span class="b">dict</span>:
+<span class="ln"></span>        <span class="k">return</span> {
+<span class="ln"></span>            <span class="s">"backend"</span>: [<span class="s">"Python"</span>, <span class="s">"FastAPI"</span>, <span class="s">"Django"</span>, <span class="s">"DRF"</span>],
+<span class="ln"></span>            <span class="s">"ml"</span>:      [<span class="s">"scikit-learn"</span>, <span class="s">"XGBoost"</span>, <span class="s">"SHAP"</span>],
+<span class="ln"></span>            <span class="s">"llm"</span>:     [<span class="s">"RAG"</span>, <span class="s">"LLM agents"</span>, <span class="s">"Ollama"</span>],
+<span class="ln"></span>            <span class="s">"data"</span>:    [<span class="s">"PostgreSQL"</span>, <span class="s">"pgvector"</span>, <span class="s">"Power BI"</span>],
+<span class="ln"></span>            <span class="s">"cloud"</span>:   [<span class="s">"AWS EC2/RDS/S3"</span>, <span class="s">"GitHub Actions"</span>],
+<span class="ln"></span>            <span class="s">"testing"</span>: [<span class="s">"pytest"</span>, <span class="s">"Playwright"</span>],
+<span class="ln"></span>        }</code></pre>
+        </div>
+
+        <div class="about__prose">
+          <p>
+            I like the part of engineering where a model or a query stops being a notebook and becomes
+            something people can call — an API with a contract, a dashboard with a decision in it,
+            a pipeline with validation before anything reaches a human.
+          </p>
+          <p>
+            My work spans <strong>REST API development</strong>, <strong>machine learning</strong>
+            (scikit-learn, XGBoost, SHAP), <strong>retrieval-augmented generation</strong> and
+            <strong>multi-agent LLM pipelines</strong>, <strong>SQL analytics on PostgreSQL</strong>,
+            automated testing with <strong>pytest</strong>, and <strong>AWS deployment</strong>.
+          </p>
+          <div class="facts">
+            <div class="fact"><span class="fact__k mono">degree</span><span class="fact__v">B.Tech, Computer Science (AI &amp; Robotics)</span></div>
+            <div class="fact"><span class="fact__k mono">school</span><span class="fact__v">Vellore Institute of Technology, Chennai</span></div>
+            <div class="fact"><span class="fact__k mono">period</span><span class="fact__v">Aug 2022 – May 2026</span></div>
+            <div class="fact"><span class="fact__k mono">cgpa</span><span class="fact__v">8.38 / 10</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── 02 experience ───────────── -->
+    <section class="section container" id="experience">
+      <header class="section__head">
+        <span class="section__idx">02</span>
+        <h2>experience</h2>
+        <span class="section__path mono">~/experience</span>
+      </header>
+
+      <article class="card xp" id="xp-primesoft">
+        <div class="xp__head">
+          <div>
+            <h3>Software Developer Intern <span class="muted">@ Primesoft</span></h3>
+            <p class="mono muted small">Chennai, India</p>
+          </div>
+          <span class="badge mono"><span class="dot dot--live" aria-hidden="true"></span>AI-Powered, Compliance-First Web Scraping Platform</span>
+        </div>
+
+        <p class="xp__lede">
+          Built a full-stack platform — FastAPI backend, React.js/Vite dashboard and a CLI — that uses
+          LLMs to turn any web page into structured data. Celery and Redis run collection in the
+          background, Server-Sent Events stream live progress to the dashboard, and a compliance layer
+          decides whether a page may be touched at all before the first request goes out.
+        </p>
+
+        <div class="pipe" id="pipeScrape" data-source="https://example.com/catalog" data-done="✓ done — grounded, PII-safe records written to the dataset">
+          <div class="pipe__toolbar">
+            <span class="mono small muted">pipeline.graph — click a stage, or</span>
+            <button class="btn btn--sm btn--primary" data-run-pipe><span aria-hidden="true">▶</span> run pipeline</button>
+          </div>
+          <ol class="flow flow--pipe" data-flow aria-label="Scraping pipeline stages"></ol>
+          <div class="pipe__detail" data-detail aria-live="polite"></div>
+          <pre class="pipe__log mono" data-log aria-label="Pipeline log"><span class="muted">$ pipeline --dry-run  # press ▶ to stream stages</span></pre>
+        </div>
+
+        <p class="label mono xp__label">tests</p>
+        <ul class="bullets">
+          <li><b>60+ pytest</b> unit and integration tests across compliance, parsing, grounding, RAG and end-to-end runs — the whole suite runs with no network access and no LLM.</li>
+        </ul>
+
+        <ul class="tags" aria-label="Stack">
+          <li>Python</li><li>FastAPI</li><li>React.js</li><li>Vite</li><li>Celery</li><li>Redis</li><li>Server-Sent Events</li><li>Playwright</li><li>BeautifulSoup</li><li>Microsoft Presidio</li><li>Ollama</li><li>OpenAI</li><li>pytest</li>
+        </ul>
+      </article>
+
+      <article class="card xp" id="xp-3edge">
+        <div class="xp__head">
+          <div>
+            <h3>Software Developer Intern <span class="muted">@ 3Edge</span></h3>
+            <p class="mono muted small">Chennai, India</p>
+          </div>
+          <span class="badge mono">AI-Assisted Question Bank Management</span>
+        </div>
+
+        <p class="xp__lede">
+          Built a Retrieval-Augmented Generation pipeline that auto-generates exam questions from uploaded
+          documents for education and corporate clients — with a validation layer so nothing reaches a
+          human reviewer ungrounded, mis-levelled, duplicated or malformed.
+        </p>
+
+        <div class="pipe" id="pipeRag" data-source="uploaded_document.pdf" data-done="✓ done — validated questions awaiting reviewer approval">
+          <div class="pipe__toolbar">
+            <span class="mono small muted">pipeline.graph — click a stage, or</span>
+            <button class="btn btn--sm btn--primary" data-run-pipe><span aria-hidden="true">▶</span> run pipeline</button>
+          </div>
+          <ol class="flow flow--pipe" data-flow aria-label="RAG pipeline stages"></ol>
+          <div class="pipe__detail" data-detail aria-live="polite"></div>
+          <pre class="pipe__log mono" data-log aria-label="Pipeline log"><span class="muted">$ pipeline --dry-run  # press ▶ to stream stages</span></pre>
+        </div>
+
+        <ul class="tags" aria-label="Stack">
+          <li>Python</li><li>PostgreSQL + pgvector</li><li>Docling</li><li>Tesseract OCR</li><li>BM25</li><li>RRF</li><li>Ollama</li><li>Qwen3-VL-8B</li><li>scikit-learn</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ───────────── 03 projects ───────────── -->
+    <section class="section container" id="projects">
+      <header class="section__head">
+        <span class="section__idx">03</span>
+        <h2>projects</h2>
+        <span class="section__path mono">~/projects</span>
+      </header>
+
+      <div class="repos">
+        <div class="repos__tabs" role="tablist" aria-label="Projects">
+          <button role="tab" id="tab-specforge" aria-controls="panel-specforge" aria-selected="true" class="repo-tab" data-repo="specforge">
+            <span class="repo-tab__name mono">specforge/</span>
+            <span class="repo-tab__desc">LLM agents · RAG · FastAPI</span>
+          </button>
+          <button role="tab" id="tab-churn" aria-controls="panel-churn" aria-selected="false" tabindex="-1" class="repo-tab" data-repo="churn">
+            <span class="repo-tab__name mono">churn-prediction/</span>
+            <span class="repo-tab__desc">ML · FastAPI · React</span>
+          </button>
+          <button role="tab" id="tab-saas" aria-controls="panel-saas" aria-selected="false" tabindex="-1" class="repo-tab" data-repo="saas">
+            <span class="repo-tab__name mono">inventory-billing-saas/</span>
+            <span class="repo-tab__desc">Django · React · AWS</span>
+          </button>
+          <button role="tab" id="tab-cohort" aria-controls="panel-cohort" aria-selected="false" tabindex="-1" class="repo-tab" data-repo="cohort">
+            <span class="repo-tab__name mono">cohort-ltv-analysis/</span>
+            <span class="repo-tab__desc">SQL · pandas · Power BI</span>
+          </button>
+        </div>
+
+        <!-- specforge -->
+        <div class="repo card" role="tabpanel" id="panel-specforge" aria-labelledby="tab-specforge">
+          <div class="repo__head">
+            <h3>SpecForge — AI Requirements Document Generator</h3>
+            <p class="muted">Scattered project documents in — PDF, DOCX, meeting notes, RFPs — and a full Functional Requirements Document out, with every requirement pointing back at the passage it came from.</p>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><span class="kpi__v">10</span><span class="kpi__k">LLM agents in the pipeline</span></div>
+            <div class="kpi"><span class="kpi__v">21</span><span class="kpi__k">FRD sections generated</span></div>
+            <div class="kpi"><span class="kpi__v">3</span><span class="kpi__k">export formats · Word, MD, JSON</span></div>
+            <div class="kpi"><span class="kpi__v">1:1</span><span class="kpi__k">requirement → source citation</span></div>
+          </div>
+          <p class="label mono">architecture</p>
+          <ol class="flow">
+            <li class="node"><b>PDF · DOCX · notes</b><span>RFPs, meeting notes</span></li>
+            <li class="node"><b>BM25 + dense</b><span>hybrid retrieval · RRF</span></li>
+            <li class="node"><b>10 agents</b><span>section drafting</span></li>
+            <li class="node"><b>Pydantic</b><span>structured JSON · auto-repair</span></li>
+            <li class="node"><b>coverage sweep</b><span>traceability matrix</span></li>
+            <li class="node"><b>Word · MD · JSON</b><span>21-section FRD</span></li>
+          </ol>
+          <div class="repo__cols">
+            <div>
+              <p class="label mono">README.md</p>
+              <ul class="bullets">
+                <li>A <b>10-agent LLM pipeline</b> that turns scattered project documents (PDF, DOCX, meeting notes, RFPs) into a <b>21-section Functional Requirements Document</b>, exported to Word, Markdown and JSON.</li>
+                <li>Hybrid retrieval — BM25 plus dense vector embeddings merged with Reciprocal Rank Fusion — so every requirement cites its source passage.</li>
+                <li>A traceability matrix ties requirements to sources, and a coverage-sweep agent goes back for content the first pass missed.</li>
+                <li>Structured JSON outputs enforced with Pydantic validation and auto-repair; model fallback, exponential backoff, response caching and local Ollama failover keep long runs alive.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mono">reliability.yml <span class="muted">(shape)</span></p>
+<pre class="snippet mono"><code><span class="p">validate</span>: pydantic → auto-repair
+<span class="p">retry</span>:    exponential backoff
+<span class="p">cache</span>:    response cache
+<span class="p">fallback</span>:
+  - primary model
+  - secondary model
+  - ollama   <span class="c"># local failover</span></code></pre>
+            </div>
+          </div>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>LLM Agents</li><li>Multi-Agent Systems</li><li>RAG</li><li>BM25</li><li>RRF</li><li>Pydantic</li><li>Ollama</li></ul>
+        </div>
+
+        <!-- churn -->
+        <div class="repo card" role="tabpanel" id="panel-churn" aria-labelledby="tab-churn" hidden>
+          <div class="repo__head">
+            <h3>Customer Churn Prediction &amp; Retention Dashboard</h3>
+            <p class="muted">End-to-end ML pipeline → explainable predictions → API → a dashboard that tells you what to do next.</p>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><span class="kpi__v">0.77</span><span class="kpi__k">ROC-AUC</span></div>
+            <div class="kpi"><span class="kpi__v">73.5%</span><span class="kpi__k">churn-class recall</span></div>
+            <div class="kpi"><span class="kpi__v">$1.9M</span><span class="kpi__k">annual revenue at risk surfaced</span></div>
+            <div class="kpi"><span class="kpi__v">6</span><span class="kpi__k">FastAPI endpoints</span></div>
+          </div>
+          <p class="label mono">architecture</p>
+          <ol class="flow">
+            <li class="node"><b>5,000 records</b><span>customer data</span></li>
+            <li class="node"><b>LogReg vs XGBoost</b><span>class weights · scale_pos_weight</span></li>
+            <li class="node"><b>SHAP</b><span>per-customer drivers</span></li>
+            <li class="node"><b>FastAPI</b><span>probability · tier · revenue-at-risk</span></li>
+            <li class="node"><b>React.js</b><span>KPIs · risk table · explanations</span></li>
+          </ol>
+          <div class="repo__cols">
+            <div>
+              <p class="label mono">README.md</p>
+              <ul class="bullets">
+                <li>Compared Logistic Regression and XGBoost with class-imbalance handling; best model reached <b>0.77 ROC-AUC</b> and <b>73.5% recall</b> on churners.</li>
+                <li>Used SHAP to rank churn drivers and mapped each driver to a recommended retention action per customer.</li>
+                <li>REST API serves churn probability, risk tier and revenue-at-risk — quantifying <b>$1.9M</b> annual revenue at risk across the portfolio.</li>
+                <li>React dashboard: portfolio KPIs, a ranked customer-risk table, and a per-customer explanation panel with next steps.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mono">top churn drivers (SHAP)</p>
+              <ol class="drivers">
+                <li><span class="mono">01</span> contract type <i style="--w:100%"></i></li>
+                <li><span class="mono">02</span> tenure <i style="--w:78%"></i></li>
+                <li><span class="mono">03</span> monthly charges <i style="--w:58%"></i></li>
+              </ol>
+              <p class="tiny muted">Rank order from the model; bar lengths are illustrative of rank, not SHAP values.</p>
+            </div>
+          </div>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>XGBoost</li><li>SHAP</li><li>FastAPI</li><li>React.js</li></ul>
+        </div>
+
+        <!-- saas -->
+        <div class="repo card" role="tabpanel" id="panel-saas" aria-labelledby="tab-saas" hidden>
+          <div class="repo__head">
+            <h3>Multi-Tenant Inventory &amp; Billing SaaS</h3>
+            <p class="muted">Tenant-isolated inventory and invoicing, deployed on AWS with CI/CD from day one.</p>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><span class="kpi__v">~40%</span><span class="kpi__k">lower API response time</span></div>
+            <div class="kpi"><span class="kpi__v">3</span><span class="kpi__k">RBAC roles</span></div>
+            <div class="kpi"><span class="kpi__v">JWT</span><span class="kpi__k">stateless auth</span></div>
+            <div class="kpi"><span class="kpi__v">CI/CD</span><span class="kpi__k">GitHub Actions</span></div>
+          </div>
+          <p class="label mono">architecture</p>
+          <ol class="flow">
+            <li class="node"><b>React.js SPA</b><span>tenant UI</span></li>
+            <li class="node"><b>Django REST</b><span>JWT · RBAC (3 roles)</span></li>
+            <li class="node"><b>PostgreSQL · RDS</b><span>normalized · indexed</span></li>
+            <li class="node"><b>S3</b><span>PDF invoices · assets</span></li>
+            <li class="node"><b>EC2</b><span>deployed via GitHub Actions</span></li>
+          </ol>
+          <div class="repo__cols">
+            <div>
+              <p class="label mono">README.md</p>
+              <ul class="bullets">
+                <li>Multi-tenant SaaS on Django REST Framework + React.js with JWT authentication and role-based access control for 3 roles.</li>
+                <li>Normalized PostgreSQL schema; indexing and query optimization cut API response time by <b>~40%</b>.</li>
+                <li>Deployed on AWS EC2 with RDS and S3; CI/CD pipeline in GitHub Actions for automated test and deploy.</li>
+                <li>Automated PDF invoice generation and low-stock email notifications for tenant admins.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mono">.github/workflows/deploy.yml <span class="muted">(shape)</span></p>
+<pre class="snippet mono"><code><span class="p">on</span>: [push]
+<span class="p">jobs</span>:
+  <span class="p">test</span>:   <span class="c"># run test suite</span>
+  <span class="p">deploy</span>: <span class="c"># ship to EC2 → RDS / S3</span>
+    <span class="p">needs</span>: test</code></pre>
+            </div>
+          </div>
+          <ul class="tags"><li>Django</li><li>DRF</li><li>React.js</li><li>PostgreSQL</li><li>AWS EC2</li><li>RDS</li><li>S3</li><li>GitHub Actions</li><li>JWT</li></ul>
+        </div>
+
+        <!-- cohort -->
+        <div class="repo card" role="tabpanel" id="panel-cohort" aria-labelledby="tab-cohort" hidden>
+          <div class="repo__head">
+            <h3>Cohort Retention &amp; Customer LTV Analysis</h3>
+            <p class="muted">Advanced SQL over 100K+ transactions, turned into a budget recommendation and an automated monthly report.</p>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><span class="kpi__v">100K+</span><span class="kpi__k">transactions</span></div>
+            <div class="kpi"><span class="kpi__v">2.3×</span><span class="kpi__k">6-mo retention, referral cohort</span></div>
+            <div class="kpi"><span class="kpi__v">15+</span><span class="kpi__k">business questions documented</span></div>
+            <div class="kpi"><span class="kpi__v">~4 h</span><span class="kpi__k">manual reporting saved / month</span></div>
+          </div>
+          <p class="label mono">architecture</p>
+          <ol class="flow">
+            <li class="node"><b>PostgreSQL</b><span>window functions · CTEs</span></li>
+            <li class="node"><b>pandas</b><span>cohorts · LTV</span></li>
+            <li class="node"><b>matplotlib · Power BI</b><span>retention curves</span></li>
+            <li class="node"><b>scheduled script</b><span>monthly KPI report</span></li>
+          </ol>
+          <div class="repo__cols">
+            <div>
+              <p class="label mono">README.md</p>
+              <ul class="bullets">
+                <li>Cohort retention and customer lifetime value on <b>100K+</b> transactions using window functions and CTEs.</li>
+                <li>Found referral-acquired customers had <b>2.3× higher</b> 6-month retention → recommended reallocating acquisition budget.</li>
+                <li>15+ business questions documented on GitHub with query-to-insight mapping.</li>
+                <li>Scheduled Python script automates monthly KPI reporting, saving ~4 hours of manual work per month.</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mono">cohorts.sql <span class="muted">(pattern)</span></p>
+<pre class="snippet mono"><code><span class="k">WITH</span> first_order <span class="k">AS</span> (
+  <span class="k">SELECT</span> customer_id,
+    <span class="f">MIN</span>(order_date) <span class="k">OVER</span> (
+      <span class="k">PARTITION BY</span> customer_id
+    ) <span class="k">AS</span> cohort_date
+  <span class="k">FROM</span> orders
+)
+<span class="c">-- … retention by months since cohort_date</span></code></pre>
+            </div>
+          </div>
+          <ul class="tags"><li>PostgreSQL</li><li>SQL</li><li>Python</li><li>pandas</li><li>matplotlib</li><li>Power BI</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── 04 skills ───────────── -->
+    <section class="section container" id="skills">
+      <header class="section__head">
+        <span class="section__idx">04</span>
+        <h2>skills</h2>
+        <span class="section__path mono">~/skills.json</span>
+      </header>
+
+      <div class="skills card">
+        <div class="skills__bar">
+          <label class="grep mono" for="skillFilter">
+            <span class="muted">$ grep -i</span>
+            <input id="skillFilter" type="search" placeholder="filter skills…" spellcheck="false" autocomplete="off" />
+          </label>
+          <span class="mono small muted" id="skillCount"></span>
+        </div>
+        <div id="skillGroups" class="skills__groups"></div>
+        <div class="xref" id="xref" aria-live="polite">
+          <span class="mono small muted">// click any skill to see where it was used</span>
+        </div>
+      </div>
+
+      <div class="certs">
+        <p class="label mono">git log --oneline certifications/</p>
+        <ul class="log mono">
+          <li><span class="hash">a900f1c</span> Microsoft Azure AI Fundamentals <span class="muted">(AI-900)</span></li>
+          <li><span class="hash">5e3d2a1</span> AWS Cloud Practitioner <span class="muted">(Udemy)</span></li>
+          <li><span class="hash">c15c0a7</span> Cisco Networking Basics</li>
+          <li><span class="hash">fa1b4e2</span> Advanced Java <span class="muted">(FITA)</span></li>
+          <li><span class="hash">f11d5c3</span> Data Science <span class="muted">(FIIT)</span></li>
+          <li><span class="hash">11b8580</span> IIT Bombay — Python 85% · C 85% · C++ 80%</li>
+          <li><span class="hash">97e0a4d</span> JEE Main — 97th percentile</li>
+          <li><span class="hash">c0de9e1</span> Member, CODEYGEN Coding Club, VIT Chennai</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────── 05 contact ───────────── -->
+    <section class="section container" id="contact">
+      <header class="section__head">
+        <span class="section__idx">05</span>
+        <h2>contact</h2>
+        <span class="section__path mono">~/contact.sh</span>
+      </header>
+
+      <div class="contact card">
+        <div>
+          <h3 class="contact__title">Let's build something.</h3>
+          <p class="muted">Graduating May 2026 and looking for Software Engineer, AI/ML Engineer or Data Analyst roles. The fastest way to reach me is email.</p>
+        </div>
+<pre class="contact__cmd mono"><code><span class="muted">$</span> <span class="c-accent">mail</span> -s <span class="s">"Hello"</span> <span id="emailText">ranjitkumarrr14@gmail.com</span></code></pre>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:ranjitkumarrr14@gmail.com">Send email</a>
+          <button class="btn" id="copyEmail"><span class="mono">cp</span> email</button>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/ranjit-kumar-33799125b" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn--ghost" href="https://github.com/Ranjit1407" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container mono small">
+    <span>© 2026 Ranjit Kumar K J</span>
+    <span class="muted">hand-written HTML/CSS/JS · 0 dependencies · rendered in <span id="renderMs">–</span> ms</span>
+    <span class="muted">press <kbd>⌘K</kbd> or <kbd>/</kbd></span>
+  </footer>
+
+  <!-- ───────────── command palette ───────────── -->
+  <dialog class="palette" id="palette" aria-label="Command palette">
+    <div class="palette__box">
+      <div class="palette__input">
+        <span class="mono muted">&gt;</span>
+        <input id="paletteInput" placeholder="Type a command or section…" spellcheck="false" autocomplete="off" aria-label="Search commands" />
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette__list" id="paletteList" role="listbox"></ul>
+    </div>
+  </dialog>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
